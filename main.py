@@ -18,6 +18,8 @@ import os
 # (cheesecake forgiveness, shredded-cheese handful,
 # whisper-water-pie); this one keeps the newest image
 # and the driest voice, so the line stays as written.
+# Second pass after checks: kept the wording, tightened
+# this note so the file history shows the revision.
 ENTRY = (
     "Third visit tonight. The pickles have started a "
     "betting pool on whether you take the cheese."
